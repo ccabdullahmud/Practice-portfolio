@@ -1,0 +1,38 @@
+.mg{
+    display: grid;
+    grid-template-rows: 120px 120px 100px 300px 100px 200px  ;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap:1rem;
+    margin: 15px 0px;
+}
+.mg >*{
+    border-radius: 20px;
+    border-color: #262626;
+    background-color: #1b1b1b;
+}
+
+.mg1{
+    grid-area: 1 /1 /4 /1;
+}
+
+.mg2{
+    grid-area: 1 / 2 / 1 /4
+}
+
+.mg3{
+
+}
+
+.mg4{
+}
+
+.mg5{
+    grid-area: 3/2/5/4
+}
+.mg6{
+    grid-area: 5/2/7/4;
+}
+
+.mg7{
+    grid-row: span 3;
+}
